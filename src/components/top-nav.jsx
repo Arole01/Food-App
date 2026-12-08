@@ -4,8 +4,8 @@ import { NavLink } from "react-router";
 
 function TopNav() {
   return (
-    <header className="sticky top-0 z-50 border-b border-gray-200 bg-white">
-      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-50 w-full border-b border-gray-200 bg-white">
+      <div className="flex w-full h-20 items-center justify-between px-5 sm:px-8 lg:px-12">
         <div className="flex shrink-0 items-center gap-2">
           <img
             className="h-10 w-10 rounded-full object-cover"

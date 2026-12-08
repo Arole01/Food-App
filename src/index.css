@@ -1,4 +1,11 @@
 @import "tailwindcss";
+
+
+body {
+  margin: 0;
+  background-color: #FFE9E2;
+}
+
 /* :root {
   --text: #6b6375;
   --text-h: #08060d;
@@ -51,9 +58,7 @@
   }
 }
 
-body {
-  margin: 0;
-}
+
 
 #root {
   width: 1126px;
